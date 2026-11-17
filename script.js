@@ -191,7 +191,12 @@ filterButtons.forEach((btn) => {
     // Filter cards
     projectCards.forEach((card) => {
       const category = card.dataset.category;
-      if (filter === 'all' || category === filter) {
+      const isMatch =
+        filter === 'all' ||
+        category === filter ||
+        (filter === 'fullstack' && category === 'apps') ||
+        (filter === 'apps' && category === 'fullstack');
+      if (isMatch) {
         card.classList.remove('is-hidden');
       } else {
         card.classList.add('is-hidden');
