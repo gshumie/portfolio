@@ -8,18 +8,29 @@
   <meta name="keywords" content="Getasew Shumie, portfolio, web developer, full stack, frontend, JavaScript, HTML, CSS, responsive design">
   <meta name="author" content="Getasew Shumie">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#090d16">
   <link rel="canonical" href="https://gshumie.github.io/portfolio/">
+  
+  <!-- OpenGraph / Social Metadata -->
   <meta property="og:title" content="Getasew Shumie | Full-Stack Web Developer">
   <meta property="og:description" content="Portfolio of Getasew Shumie, a full-stack web developer and information technology student creating polished, responsive web experiences.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gshumie.github.io/portfolio/">
   <meta property="og:image" content="https://gshumie.github.io/portfolio/image/profile.jpg">
   <meta property="og:image:alt" content="Portrait of Getasew Shumie">
+  
+  <!-- Twitter Card Metadata -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Getasew Shumie | Full-Stack Web Developer">
   <meta name="twitter:description" content="Portfolio of Getasew Shumie, a full-stack web developer and information technology student creating polished, responsive web experiences.">
   <meta name="twitter:image" content="https://gshumie.github.io/portfolio/image/profile.jpg">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  
+  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -33,242 +44,724 @@
       ]
     }
   </script>
+  
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Loading Screen -->
   <div id="loadingScreen" class="loading-screen" aria-hidden="true">
-    <div class="loader"></div>
+    <div class="loader-wrapper">
+      <div class="loader"></div>
+      <span class="loader-text">Loading portfolio...</span>
+    </div>
   </div>
 
-  <div class="theme-toggle">
-    <button id="themeToggle" class="theme-button" aria-label="Toggle dark and light mode">
-      <span class="theme-icon" aria-hidden="true">🌙</span>
-    </button>
-  </div>
-
+  <!-- Sticky Glassmorphic Header -->
   <header class="site-header">
     <nav class="nav container">
-      <a class="logo" href="#home">Getasew Shumie</a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#contact">Contact</a></li>
+      <a class="logo" href="#home" aria-label="Getasew Shumie Home">
+        <span class="logo-bracket">&lt;</span>Getasew <span class="logo-highlight">Shumie</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-button" aria-label="Toggle dark and light mode">
+          <svg class="theme-icon-sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main id="home">
+    <!-- Hero Section -->
     <section class="hero container reveal">
       <div class="hero-content">
+        <!-- Availability Badge -->
+        <div class="availability-badge" aria-label="Status: Available for new opportunities">
+          <span class="pulsing-dot" aria-hidden="true"></span>
+          <span class="badge-text">Available for new opportunities</span>
+        </div>
+
         <p class="eyebrow">Full-Stack Web Developer</p>
-        <h1>Hello, I'm <span class="highlight">Getasew</span><span id="typingText" class="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span></h1>
-        <p>
+        
+        <h1 class="hero-title">
+          Hello, I'm <span class="highlight">Getasew</span><span id="typingText" class="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+        </h1>
+        
+        <p class="hero-description">
           I build polished, responsive web experiences with a strong focus on user-friendly design,
           modern JavaScript, and clean frontend architecture.
         </p>
+        
         <div class="hero-actions">
-          <a class="btn primary" id="resumeDownloadBtn" href="files/Getasew_Shumie_CV.pdf" download="Getasew_Shumie_CV.pdf">Download CV</a>
-          <a class="btn secondary" href="#contact">Contact Me</a>
+          <a class="btn primary" id="resumeDownloadBtn" href="files/Getasew_Shumie_CV.pdf" download="Getasew_Shumie_CV.pdf">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download CV</span>
+          </a>
+          
+          <a class="btn secondary" href="#contact">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Contact Me</span>
+          </a>
+
+          <button type="button" class="btn ghost copy-btn" id="copyEmailBtn" aria-label="Copy email address getasewshumie@gmail.com">
+            <svg class="copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span class="copy-label">Copy Email</span>
+          </button>
         </div>
       </div>
+      
       <div class="hero-media">
-        <img src="image/profile.jpg" alt="Portrait of Getasew Shumie">
+        <div class="portrait-container">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <div class="portrait-ring">
+            <img src="image/profile.jpg" alt="Portrait of Getasew Shumie" class="profile-img" width="340" height="340">
+          </div>
+          
+          <!-- Floating Tech Badges -->
+          <div class="floating-badge badge-top" aria-hidden="true">
+            <span class="badge-icon">⚡</span>
+            <div class="badge-info">
+              <span class="badge-title">Full-Stack Dev</span>
+              <span class="badge-sub">Clean Architecture</span>
+            </div>
+          </div>
+          
+          <div class="floating-badge badge-bottom" aria-hidden="true">
+            <span class="badge-icon">🚀</span>
+            <div class="badge-info">
+              <span class="badge-title">6+ Web Projects</span>
+              <span class="badge-sub">Live & Verified</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="section container reveal">
-      <h2>About Me</h2>
-      <p>
-        I am a university student and aspiring full-stack developer who enjoys turning ideas into practical
-        digital products. My work combines creativity, problem-solving, and a genuine passion for making the web more accessible.
-      </p>
+      <div class="section-header">
+        <span class="section-tag">Overview</span>
+        <h2>About Me</h2>
+      </div>
+      
+      <div class="about-card">
+        <p class="about-lead">
+          I am a university student and aspiring full-stack developer who enjoys turning ideas into practical
+          digital products. My work combines creativity, problem-solving, and a genuine passion for making the web more accessible.
+        </p>
+        
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon" aria-hidden="true">💻</div>
+            <div class="highlight-content">
+              <h4>Modern Web Focus</h4>
+              <p>Designing semantic, responsive, accessible interfaces with modern JavaScript and clean CSS.</p>
+            </div>
+          </div>
+          
+          <div class="highlight-item">
+            <div class="highlight-icon" aria-hidden="true">🔗</div>
+            <div class="highlight-content">
+              <h4>API & Integrations</h4>
+              <p>Seamlessly integrating secure payment workflows, asynchronous RESTful APIs, and cloud services.</p>
+            </div>
+          </div>
+          
+          <div class="highlight-item">
+            <div class="highlight-icon" aria-hidden="true">🎯</div>
+            <div class="highlight-content">
+              <h4>User-Centric Design</h4>
+              <p>Prioritizing performance, responsive layouts, intuitive UX, and cross-browser consistency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- Modernized Skills Section -->
     <section id="skills" class="section container reveal">
-      <h2>Skills</h2>
-      <p>These are the tools and techniques I use to turn ideas into reliable digital products.</p>
-      <div class="skill-grid">
-        <div class="skill-item">
-          <div class="skill-meta"><span>HTML5</span><span>95%</span></div>
-          <div class="progress-bar"><span data-progress="95"></span></div>
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2>Skills & Capabilities</h2>
+        <p class="section-subtitle">These are the tools, languages, and techniques I use to turn ideas into reliable digital products.</p>
+      </div>
+
+      <div class="skills-categories-grid">
+        <!-- Frontend Development Category -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <div class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3 class="category-title">Frontend Development</h3>
+              <p class="category-desc">Crafting responsive, accessible, high-performance user interfaces.</p>
+            </div>
+          </div>
+
+          <div class="skills-pill-grid">
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon html-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L3 5v12l9 5 9-5V5l-9-3zm6.8 4.7l-.6 6.9-6.2 3.4-6.2-3.4-.6-6.9H18.8z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">HTML5</span>
+              </div>
+              <span class="skill-detail">Semantic Architecture, SEO & a11y</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon css-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 3l1.8 15.6L12 21l7.2-2.4L21 3H3zm14.3 4.8l-.2 2.4-5.1.1.1 2.3 4.9.1-.5 5.6-4.5 1.5-4.5-1.5-.3-3.6h2.4l.2 1.8 2.2.7 2.2-.7.2-2.4-7.2-.1-.5-6h11.1z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">CSS3</span>
+              </div>
+              <span class="skill-detail">Flexbox, CSS Grid, Modern Animations</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon js-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 3h18v18H3V3zm11.5 13.8c1.3 0 2.2-.7 2.2-1.9v-5.4h-1.8v5.2c0 .5-.3.8-.8.8s-.8-.3-.8-.8v-3.4h-1.8v3.6c0 1.2.9 1.9 3 1.9zm-6-1.5c.4.2.9.4 1.4.4.7 0 1.1-.3 1.1-.8 0-.5-.3-.7-1.1-1.1-.9-.4-1.8-.9-1.8-2 0-1.2 1-1.9 2.4-1.9.6 0 1.2.2 1.5.4l-.5 1.3c-.3-.2-.7-.3-1.1-.3-.6 0-.8.3-.8.6 0 .5.3.7 1.1 1 .9.4 1.8.9 1.8 2.1 0 1.3-1 2-2.5 2-.8 0-1.5-.2-1.9-.5l.5-1.2z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">Modern JavaScript</span>
+              </div>
+              <span class="skill-detail">ES6+, Asynchronous JS, DOM APIs</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon responsive-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </span>
+                <span class="skill-name">Responsive UI/UX</span>
+              </div>
+              <span class="skill-detail">Mobile-First, Fluid Layouts, Glassmorphism</span>
+            </div>
+          </div>
         </div>
-        <div class="skill-item">
-          <div class="skill-meta"><span>CSS3</span><span>92%</span></div>
-          <div class="progress-bar"><span data-progress="92"></span></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-meta"><span>JavaScript</span><span>90%</span></div>
-          <div class="progress-bar"><span data-progress="90"></span></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-meta"><span>Responsive Design</span><span>94%</span></div>
-          <div class="progress-bar"><span data-progress="94"></span></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-meta"><span>Git & GitHub</span><span>88%</span></div>
-          <div class="progress-bar"><span data-progress="88"></span></div>
+
+        <!-- Tools & Workflow Category -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <div class="category-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="category-title">Tools & Workflow</h3>
+              <p class="category-desc">Modern developer tooling, version control, and automated deployments.</p>
+            </div>
+          </div>
+
+          <div class="skills-pill-grid">
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon git-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2.6 10.6L10.6 2.6c.8-.8 2.1-.8 2.8 0l8 8c.8.8.8 2.1 0 2.8l-8 8c-.8.8-2.1.8-2.8 0l-8-8c-.8-.7-.8-2 0-2.8zm11 1.4v-1.6a2 2 0 0 0-1-1.7V6.4a2 2 0 1 0-1.4 0v2.3a2 2 0 0 0-1 1.7v3.2a2 2 0 0 0-1 1.7 2 2 0 1 0 3.4 1.4l2-2a2 2 0 0 0 .6.1 2 2 0 1 0-1.6-1.8z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">Git</span>
+              </div>
+              <span class="skill-detail">Version Control, Branching & Merging</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon github-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">GitHub</span>
+              </div>
+              <span class="skill-detail">Actions CI/CD, Pages & Collaboration</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon vercel-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 1L24 22H0L12 1Z"/>
+                  </svg>
+                </span>
+                <span class="skill-name">Vercel</span>
+              </div>
+              <span class="skill-detail">Production Hosting & Edge Deployments</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon api-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                  </svg>
+                </span>
+                <span class="skill-name">REST APIs</span>
+              </div>
+              <span class="skill-detail">JSON Integration, Fetch API, Chapa API</span>
+            </div>
+
+            <div class="skill-pill">
+              <div class="skill-pill-header">
+                <span class="skill-icon cli-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                  </svg>
+                </span>
+                <span class="skill-name">Command Line (CLI)</span>
+              </div>
+              <span class="skill-detail">PowerShell, Git CLI & Dev Tooling</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Enhanced Selected Projects Showcase -->
     <section id="projects" class="section container reveal">
-      <h2>Selected Projects</h2>
-      <div class="project-grid">
-        <article class="project-card">
-          <h3>Habesha Luxe</h3>
-          <p>A modern e-commerce web application featuring Chapa payment API integration, cart management, and seamless administrative workflows.</p>
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2>Selected Projects</h2>
+        <p class="section-subtitle">A collection of web applications, client solutions, and frontend architectures.</p>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+          All Projects <span class="filter-count">6</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="apps" role="tab" aria-selected="false">
+          Full-Stack & Apps <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+          Frontend & UI <span class="filter-count">3</span>
+        </button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <!-- Project 1: Habesha Luxe -->
+        <article class="project-card" data-category="apps">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">E-Commerce & Payments</span>
+              <h3 class="project-title">Habesha Luxe</h3>
+            </div>
+            <p class="project-description">
+              A modern e-commerce web application featuring Chapa payment API integration, cart management, and seamless administrative workflows.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">E-Commerce</span>
+              <span class="tech-tag">Chapa API</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Cart Logic</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://habesha-luxe.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Habesha Luxe">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://habesha-luxe.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Habesha Luxe">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/habesha-luxe" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Habesha Luxe on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/habesha-luxe" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Habesha Luxe on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
-        <article class="project-card">
-          <h3>FolioMD</h3>
-          <p>A minimalist, Swiss-inspired Markdown-to-PDF and HTML document converter built with clean UI aesthetics and client-side processing.</p>
+
+        <!-- Project 2: FolioMD -->
+        <article class="project-card" data-category="apps">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">Developer Tooling</span>
+              <h3 class="project-title">FolioMD</h3>
+            </div>
+            <p class="project-description">
+              A minimalist, Swiss-inspired Markdown-to-PDF and HTML document converter built with clean UI aesthetics and client-side processing.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Markdown Engine</span>
+              <span class="tech-tag">PDF Converter</span>
+              <span class="tech-tag">Swiss UI</span>
+              <span class="tech-tag">XSS Hardened</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://folio-md.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for FolioMD">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://folio-md.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for FolioMD">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/FolioMD" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for FolioMD on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/FolioMD" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for FolioMD on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
-        <article class="project-card">
-          <h3>NOVA</h3>
-          <p>A sleek, modern digital agency and SaaS landing page featuring responsive interactive layouts and seamless contact workflows.</p>
+
+        <!-- Project 3: NOVA -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">Agency & SaaS</span>
+              <h3 class="project-title">NOVA</h3>
+            </div>
+            <p class="project-description">
+              A sleek, modern digital agency and SaaS landing page featuring responsive interactive layouts and seamless contact workflows.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">SaaS UI</span>
+              <span class="tech-tag">Landing Page</span>
+              <span class="tech-tag">Responsive</span>
+              <span class="tech-tag">CSS Grid</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://gshumie.github.io/nova/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for NOVA">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://gshumie.github.io/nova/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for NOVA">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/nova" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for NOVA on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/nova" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for NOVA on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
-        <article class="project-card">
-          <h3>Personal Portfolio</h3>
-          <p>A modern, responsive portfolio site built with semantic HTML, CSS, and JavaScript.</p>
+
+        <!-- Project 4: Personal Portfolio -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">Portfolio & Brand</span>
+              <h3 class="project-title">Personal Portfolio</h3>
+            </div>
+            <p class="project-description">
+              A modern, responsive portfolio site built with semantic HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Glassmorphism</span>
+              <span class="tech-tag">Theme Switcher</span>
+              <span class="tech-tag">Formspree API</span>
+              <span class="tech-tag">CI/CD</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://gshumie.github.io/portfolio/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Personal Portfolio">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://gshumie.github.io/portfolio/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Personal Portfolio">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/portfolio" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Personal Portfolio on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/portfolio" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Personal Portfolio on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
-        <article class="project-card">
-          <h3>Calculator App</h3>
-          <p>A lightweight calculator experience with intuitive interactions and a clean UI.</p>
+
+        <!-- Project 5: Calculator App -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">Frontend Utility</span>
+              <h3 class="project-title">Calculator App</h3>
+            </div>
+            <p class="project-description">
+              A lightweight calculator experience with intuitive interactions and a clean UI.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Math Engine</span>
+              <span class="tech-tag">DOM Events</span>
+              <span class="tech-tag">Responsive</span>
+              <span class="tech-tag">CSS Keyframes</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://gshumie.github.io/calculator-app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Calculator App">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://gshumie.github.io/calculator-app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for Calculator App">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/calculator-app" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Calculator App on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/calculator-app" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for Calculator App on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
-        <article class="project-card">
-          <h3>To-Do List</h3>
-          <p>A task manager that keeps everyday priorities organized in a simple interface.</p>
+
+        <!-- Project 6: To-Do List -->
+        <article class="project-card" data-category="apps">
+          <div class="project-card-top">
+            <div class="project-card-header">
+              <span class="project-badge">Productivity</span>
+              <h3 class="project-title">To-Do List</h3>
+            </div>
+            <p class="project-description">
+              A task manager that keeps everyday priorities organized in a simple interface.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag">Task Manager</span>
+              <span class="tech-tag">Local Storage</span>
+              <span class="tech-tag">State Logic</span>
+              <span class="tech-tag">Accessibility</span>
+            </div>
+          </div>
           <div class="project-links">
-            <a class="project-link" href="https://gshumie.github.io/todo-list/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for To-Do List">
-              <span aria-hidden="true">↗</span> Live Demo
+            <a class="project-link live-link" href="https://gshumie.github.io/todo-list/" target="_blank" rel="noopener noreferrer" aria-label="Open Live Demo for To-Do List">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+              <span>Live Demo</span>
             </a>
-            <a class="project-link" href="https://github.com/gshumie/todo-list" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for To-Do List on GitHub">
-              <span aria-hidden="true">💻</span> Source Code (GitHub)
+            <a class="project-link github-link" href="https://github.com/gshumie/todo-list" target="_blank" rel="noopener noreferrer" aria-label="View Source Code for To-Do List on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>Source Code</span>
             </a>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- Certificates Section -->
     <section id="certificates" class="section container reveal">
-      <h2>Certificates</h2>
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2>Certificates</h2>
+        <p class="section-subtitle">Verified professional milestones in modern frontend development and software engineering.</p>
+      </div>
+
       <div class="certificate-grid">
         <article class="certificate-card">
-          <h3>Responsive Web Design</h3>
-          <p>Completed an in-depth training series focused on semantic HTML, CSS layout, and accessibility principles.</p>
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="7"></circle>
+              <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+            </svg>
+          </div>
+          <h3 class="cert-title">Responsive Web Design</h3>
+          <p class="cert-desc">Completed an in-depth training series focused on semantic HTML, CSS layout, and accessibility principles.</p>
         </article>
+
         <article class="certificate-card">
-          <h3>JavaScript Essentials</h3>
-          <p>Built practical understanding of DOM manipulation, events, APIs, and frontend interactivity.</p>
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <h3 class="cert-title">JavaScript Essentials</h3>
+          <p class="cert-desc">Built practical understanding of DOM manipulation, events, APIs, and frontend interactivity.</p>
         </article>
+
         <article class="certificate-card">
-          <h3>GitHub Foundations</h3>
-          <p>Learned version control, collaboration workflows, and modern software project management habits.</p>
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </div>
+          <h3 class="cert-title">GitHub Foundations</h3>
+          <p class="cert-desc">Learned version control, collaboration workflows, and modern software project management habits.</p>
         </article>
       </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="section container reveal">
-      <h2>Let's Connect</h2>
-      <p>
-        If you are looking for a motivated developer or want to collaborate on a project, feel free to reach out.
-      </p>
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2>Let's Connect</h2>
+        <p class="section-subtitle">
+          If you are looking for a motivated developer or want to collaborate on a project, feel free to reach out.
+        </p>
+      </div>
+
       <div class="contact-wrapper">
         <div class="contact-info">
-          <h3>Contact Details</h3>
-          <p>Connect with me directly via email or check out my profiles below:</p>
-          <a class="contact-link" href="mailto:getasewshumie@gmail.com">
-            <span aria-hidden="true">✉</span> getasewshumie@gmail.com
-          </a>
-          <a class="contact-link" href="https://github.com/gshumie" target="_blank" rel="noopener noreferrer">
-            <span aria-hidden="true">🐙</span> GitHub (gshumie)
-          </a>
-          <a class="contact-link" href="https://www.linkedin.com/in/gshumie" target="_blank" rel="noopener noreferrer">
-            <span aria-hidden="true">💼</span> LinkedIn
-          </a>
+          <div class="contact-info-header">
+            <h3>Contact Details</h3>
+            <p>Connect with me directly via email or check out my profiles below:</p>
+          </div>
+
+          <div class="contact-links-list">
+            <a class="contact-link" href="mailto:getasewshumie@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div class="contact-meta">
+                <span class="contact-label">Email Address</span>
+                <span class="contact-value">getasewshumie@gmail.com</span>
+              </div>
+            </a>
+
+            <a class="contact-link" href="https://github.com/gshumie" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+              </span>
+              <div class="contact-meta">
+                <span class="contact-label">GitHub Profile</span>
+                <span class="contact-value">github.com/gshumie</span>
+              </div>
+            </a>
+
+            <a class="contact-link" href="https://www.linkedin.com/in/gshumie" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28m1.37 9.74v-8.37H5.09v8.37h2.74z"/>
+                </svg>
+              </span>
+              <div class="contact-meta">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/gshumie</span>
+              </div>
+            </a>
+          </div>
         </div>
+
         <form id="contactForm" class="contact-form" action="https://formspree.io/f/xdeeaavo" method="POST" novalidate>
           <div class="form-group">
             <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
             <input type="text" id="name" name="name" placeholder="Getasew Shumie" required autocomplete="name" aria-required="true">
             <span class="field-error" id="nameError" aria-live="polite"></span>
           </div>
+
           <div class="form-group">
             <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
             <input type="email" id="email" name="email" placeholder="name@example.com" required autocomplete="email" aria-required="true">
             <span class="field-error" id="emailError" aria-live="polite"></span>
           </div>
+
           <div class="form-group">
             <label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
             <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Collaboration" required aria-required="true">
             <span class="field-error" id="subjectError" aria-live="polite"></span>
           </div>
+
           <div class="form-group">
             <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
             <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, timeline, or idea..." required aria-required="true"></textarea>
             <span class="field-error" id="messageError" aria-live="polite"></span>
           </div>
+
           <button type="submit" id="submitBtn" class="btn primary submit-btn">
             <span class="btn-text">Send Message</span>
             <span class="btn-loader" aria-hidden="true"></span>
           </button>
+          
           <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- Sleek Footer -->
   <footer class="footer container">
-    <p>© 2026 Getasew Shumie. Built with care.</p>
-    <div class="footer-links">
-      <a href="#home">Back to top</a>
-      <a href="#contact">Contact</a>
+    <div class="footer-content">
+      <p class="copyright">© 2026 Getasew Shumie. Built with precision & modern web standards.</p>
+      <div class="footer-links">
+        <a href="#home">Back to top ↑</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastMessage">Email copied to clipboard!</span>
+  </div>
 
   <script src="script.js"></script>
 </body>
