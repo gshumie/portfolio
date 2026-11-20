@@ -56,11 +56,11 @@ All active projects feature live demos and accessible GitHub source code reposit
 
 | Project | Description | Live Demo | Source Code |
 | :--- | :--- | :---: | :---: |
+| **Cadence Ledger** | Full-stack personal finance and subscription ledger featuring dual-currency support (`USD` & `ETB`), Supabase multi-user authentication with instant demo mode, automated recurring bill scheduling, interactive Recharts analytics, CSV export, and installable PWA mobile support. | [🔗 Live Demo](https://cadence-ledger.vercel.app) | [💻 GitHub](https://github.com/gshumie/cadence-ledger) |
 | **Habesha Luxe** | Modern e-commerce web application featuring Chapa payment API integration, cart management, and seamless administrative workflows. | [🔗 Live Demo](https://habesha-luxe.vercel.app/) | [💻 GitHub](https://github.com/gshumie/habesha-luxe) |
 | **FolioMD** | High-craft Markdown to PDF / HTML converter built with clean Swiss UI aesthetics and client-side processing. | [🔗 Live Demo](https://folio-md.vercel.app) | [💻 GitHub](https://github.com/gshumie/FolioMD) |
 | **NOVA** | Sleek, modern digital agency and SaaS landing page featuring responsive interactive layouts and seamless contact workflows. | [🔗 Live Demo](https://gshumie.github.io/nova/) | [💻 GitHub](https://github.com/gshumie/nova) |
 | **Savora Express** | Responsive, multi-page restaurant website and frontend ordering demonstration with mobile-friendly layout. | [🔗 Live Demo](https://gshumie.github.io/Savora-express/) | [💻 GitHub](https://github.com/gshumie/Savora-express) |
-| **Cadence** | Precision recurring expense and subscription tracking ledger with high-density financial UI. | — | [💻 GitHub](https://github.com/gshumie/Cadence) |
 | **Personal Portfolio** | The source code powering this modern, responsive portfolio site built with semantic HTML, CSS, and JavaScript. | [🔗 Live Demo](https://gshumie.github.io/portfolio/) | [💻 GitHub](https://github.com/gshumie/portfolio) |
 
 ---

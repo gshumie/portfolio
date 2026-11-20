@@ -923,6 +923,28 @@ body[data-theme="light"] .theme-icon-moon {
   gap: 0.85rem;
 }
 
+.project-card-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-pill);
+  margin-bottom: 0.25rem;
+}
+
+.project-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-smooth);
+}
+
+.project-card:hover .project-card-media img {
+  transform: scale(1.04);
+}
+
 .project-badge {
   font-size: 0.72rem;
   font-weight: 700;
