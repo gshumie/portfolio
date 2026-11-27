@@ -686,6 +686,55 @@ body[data-theme="light"] .theme-icon-moon {
 /* ==========================================================================
    About Section
    ========================================================================== */
+.section-header-top {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.85rem;
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: var(--radius-full);
+  color: #34d399;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 0 16px -2px rgba(52, 211, 153, 0.25);
+  backdrop-filter: blur(8px);
+  transition: var(--transition-smooth);
+}
+
+.verified-badge:hover {
+  background: rgba(52, 211, 153, 0.18);
+  border-color: rgba(52, 211, 153, 0.55);
+  box-shadow: 0 0 22px rgba(52, 211, 153, 0.4);
+  transform: translateY(-1px);
+}
+
+.verified-badge .verified-icon {
+  flex-shrink: 0;
+  color: #34d399;
+  filter: drop-shadow(0 0 4px rgba(52, 211, 153, 0.45));
+}
+
+body[data-theme="light"] .verified-badge {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #059669;
+  box-shadow: 0 2px 12px rgba(16, 185, 129, 0.15);
+}
+
+body[data-theme="light"] .verified-badge .verified-icon {
+  color: #059669;
+}
+
 .about-card {
   padding: 2.5rem;
 }
@@ -694,14 +743,21 @@ body[data-theme="light"] .theme-icon-moon {
   font-size: 1.15rem;
   color: var(--text);
   line-height: 1.8;
+  margin: 0 0 1.25rem;
+}
+
+.about-narrative {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
   margin: 0 0 2rem;
 }
 
 .about-highlights {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-  padding-top: 1.5rem;
+  gap: 1.25rem;
+  padding-top: 1.75rem;
   border-top: 1px solid var(--border);
 }
 
@@ -709,26 +765,79 @@ body[data-theme="light"] .theme-icon-moon {
   display: flex;
   gap: 1rem;
   align-items: flex-start;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  transition: var(--transition-smooth);
+}
+
+body[data-theme="light"] .highlight-item {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.highlight-item:hover {
+  background: var(--surface-card-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+body[data-theme="light"] .highlight-item:hover {
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 
 .highlight-icon {
-  font-size: 1.5rem;
-  line-height: 1;
-  padding-top: 0.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  color: var(--accent);
+  transition: var(--transition-fast);
+}
+
+.highlight-icon.verified-highlight-icon {
+  background: rgba(52, 211, 153, 0.12);
+  border-color: rgba(52, 211, 153, 0.25);
+  color: #34d399;
+}
+
+.highlight-icon.stat-highlight-icon {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.25);
+  color: #38bdf8;
+}
+
+.highlight-icon.stack-highlight-icon {
+  background: rgba(129, 140, 248, 0.12);
+  border-color: rgba(129, 140, 248, 0.25);
+  color: #818cf8;
 }
 
 .highlight-content h4 {
   margin: 0 0 0.35rem;
-  font-size: 1rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
 }
 
 .highlight-content p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--text-secondary);
-  line-height: 1.55;
+  line-height: 1.5;
 }
 
 /* ==========================================================================
@@ -1414,11 +1523,15 @@ body[data-theme="light"] .theme-icon-moon {
   }
 
   .about-highlights {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
   }
 }
 
 @media (max-width: 768px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
   .menu-toggle {
     display: flex;
   }
