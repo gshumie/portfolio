@@ -173,7 +173,7 @@ Feel free to connect or reach out regarding web development opportunities, proje
 
 - **Email:** [getasewshumie@gmail.com](mailto:getasewshumie@gmail.com)
 - **GitHub:** [@gshumie](https://github.com/gshumie)
-- **LinkedIn:** [Getasew Shumie](https://www.linkedin.com/in/gshumie)
+- **LinkedIn:** [Getasew Shumie](https://www.linkedin.com/in/getasew-shumie-837a02456)
 - **Portfolio:** [https://gshumie.github.io/portfolio/](https://gshumie.github.io/portfolio/)
 
 ---
